@@ -79,3 +79,60 @@
 | **Push**     | ತಳ್ಳು (Tallu) ↔ నెట్టు  | ತಳ್ಳಿದೆ (Tallide) ↔ నెట్టాను | ತಳ್ಳುತ್ತಿದ್ದೀನಿ (Talluttiddini) ↔ నెట్టుతున్నాను | ತಳ್ಳುತ್ತೇನೆ (Talluttene) ↔ నెట్టుతాను |
 | **Pull**     | ಎಳಿ (Eli) ↔ లాగు        | ಎಳೆದೆ (Elede) ↔ లాగాను       | ಎಳೆಯುತ್ತಿದ್ದೀನಿ (Eleyuttiddini) ↔ లాగుతున్నాను   | ಎಳೆಯುತ್ತೇನೆ (Eleyuttene) ↔ లాగుతాను   |
 | **Find/Get** | ಪಡೆ (Pade) ↔ పొందు      | ಪಡೆದೆ (Padede) ↔ పొందాను     | ಪಡೆಯುತ್ತಿದ್ದೀನಿ (Padeyuttiddini) ↔ పొందుతున్నాను | ಪಡೆಯುತ್ತೇನೆ (Padeyuttene) ↔ పొందుతాను |
+
+---
+
+Here is the exact formula for turning any Kannada verb into a negative, followed by a cheat sheet of the top 10 most used verbs.
+
+## The 3 Negative Formulas
+
+### 1. Past Negative ("I did not...")
+
+**The Rule:** Root Verb + **ಲಿಲ್ಲ (lilla)**
+**The Telugu Match:** Root Verb + **లేదు (ledu)**
+
+- **Kannada:** ಮಾಡು (Maadu) + ಲಿಲ್ಲ (lilla) = **ಮಾಡಲಿಲ್ಲ** (Maadalilla / మాడలిల్ల)
+- **Telugu:** చేయి (Cheyi) + లేదు (ledu) = **చేయలేదు** (Cheyaledu)
+
+### 2. Present Continuous Negative ("I am not...")
+
+**The Rule:** Present Stem + **ಇಲ್ಲ (illa)**
+**The Telugu Match:** Root Verb + **డం లేదు (dam ledu)**
+
+- **Kannada:** ಮಾಡುತ್ತ (Maadutta) + ಇಲ್ಲ (illa) = **ಮಾಡುತ್ತಿಲ್ಲ** (Maaduttilla / మాడುತ್ತಿల్ల)
+- **Telugu:** చేయడం (Cheyadam) + లేదు (ledu) = **చేయడం లేదు** (Cheyadam ledu)
+
+### 3. Future / Habitual Negative ("I will not..." / "I don't...")
+
+**The Rule:** Root Verb + **ಅಲ್ಲ (alla)**
+**The Telugu Match:** Root Verb + **అను (anu)** _(for 1st person)_
+
+- **Kannada:** ಮಾಡು (Maadu) + ಅಲ್ಲ (alla) = **ಮಾಡಲ್ಲ** (Maadalla / మాడల్ల)
+- **Telugu:** చేయి (Cheyi) + అను (anu) = **చేయను** (Cheyanu)
+
+> **The Kannada "Super Hack":** In Telugu, the future negative changes depending on who is speaking (I won't = _cheyanu_, You won't = _cheyavu_, He won't = _cheyadu_). **In Kannada, you use the exact same word for everyone!**
+>
+> - _Naanu_ maadalla (I won't do)
+> - _Neenu_ maadalla (You won't do)
+> - _Avanu_ maadalla (He won't do)
+
+---
+
+## Top 10 Core Verbs in the Negative
+
+Here is how those formulas apply to the 10 most common daily verbs. The pronunciations in English and Telugu script are included for the Kannada words.
+
+| English   | Root (Kannada ↔ Telugu) | Past Negative (I did not...)                          | Present Negative (I am not...)                                   | Future Negative (I will not...)               |
+| --------- | ----------------------- | ----------------------------------------------------- | ---------------------------------------------------------------- | --------------------------------------------- |
+| **Do**    | ಮಾಡು (Maadu) ↔ చేయి     | ಮಾಡಲಿಲ್ಲ (Maadalilla / మాడలిల్ల) ↔ చేయలేదు            | ಮಾಡುತ್ತಿಲ್ಲ (Maaduttilla / మాడುತ್ತಿల్ల) ↔ చేయడం లేదు             | ಮಾಡಲ್ಲ (Maadalla / మాడల్ల) ↔ చేయను            |
+| **Come**  | ಬರು (Baru)\* ↔ రా       | ಬರಲಿಲ್ಲ (Baralilla / బరలిల్ల) ↔ రాలేదు                | ಬರುತ್ತಿಲ್ಲ (Baruttilla / బరుత్తిల్ల) ↔ రావడం లేదు                | ಬರಲ್ಲ (Baralla / బరల్ల) ↔ రాను                |
+| **Go**    | ಹೋಗು (Hogu) ↔ వెళ్ళు    | ಹೋಗಲಿಲ್ಲ (Hogalilla / హోగలిల్ల) ↔ వెళ్ళలేదు           | ಹೋಗುತ್ತಿಲ್ಲ (Hoguttilla / హోగుత్తిల్ల) ↔ వెళ్ళడం లేదు            | ಹೋಗಲ್ಲ (Hogalla / హోగల్ల) ↔ వెళ్ళను           |
+| **Give**  | ಕೊಡು (Kodu) ↔ ఇవ్వు     | ಕೊಡಲಿಲ್ಲ (Kodalilla / కొడలిల్ల) ↔ ఇవ్వలేదు            | ಕೊಡುತ್ತಿಲ್ಲ (Koduttilla / కొడుత్తిల్ల) ↔ ఇవ్వడం లేదు             | ಕೊಡಲ್ಲ (Kodalla / కొడల్ల) ↔ ఇవ్వను            |
+| **Take**  | ತಗೊ (Tago) ↔ తీసుకో     | ತಗೊಳ್ಳಲಿಲ್ಲ (Tagollalilla / తగొళ్ళలిల్ల) ↔ తీసుకోలేదు | ತಗೊಳ್ಳುತ್ತಿಲ್ಲ (Tagolluttilla / తగొళ్ళుత్తిల్ల) ↔ తీసుకోవడం లేదు | ತಗೊಳ್ಳಲ್ಲ (Tagollalla / తగొళ్ళల్ల) ↔ తీసుకోను |
+| **Eat**   | ತಿನ್ನು (Tinnu) ↔ తిను   | ತಿನ್ನಲಿಲ್ಲ (Tinnalilla / తిన్నలిల్ల) ↔ తినలేదు        | ತಿನ್ನುತ್ತಿಲ್ಲ (Tinnuttilla / తిన్నుత్తిల్ల) ↔ తినడం లేదు         | ತಿನ್ನಲ್ಲ (Tinnalla / తిన్నల్ల) ↔ తినను        |
+| **Drink** | ಕುಡಿ (Kudi) ↔ తాగు      | ಕುಡಿಯಲಿಲ್ಲ (Kudiyalilla / కుడియలిల్ల) ↔ తాగలేదు       | ಕುಡಿಯುತ್ತಿಲ್ಲ (Kudiyuttilla / కుడియుత్తిల్ల) ↔ తాగడం లేదు        | ಕುಡಿಯಲ್ಲ (Kudiyalla / కుడియల్ల) ↔ తాగను       |
+| **Tell**  | ಹೇಳು (Helu) ↔ చెప్పు    | ಹೇಳಲಿಲ್ಲ (Helalilla / హేళలిల్ల) ↔ చెప్పలేదు           | ಹೇಳುತ್ತಿಲ್ಲ (Heluttilla / హేళుత్తిల్ల) ↔ చెప్పడం లేదు            | ಹೇಳಲ್ಲ (Helalla / హేళల్ల) ↔ చెప్పను           |
+| **See**   | ನೋಡು (Nodu) ↔ చూడు      | ನೋಡಲಿಲ್ಲ (Nodalilla / నోడలిల్ల) ↔ చూడలేదు             | ನೋಡುತ್ತಿಲ್ಲ (Noduttilla / నోడుత్తిల్ల) ↔ చూడడం లేదు              | ನೋಡಲ್ಲ (Nodalla / నోడల్ల) ↔ చూడను             |
+| **Sleep** | ಮಲಗು (Malagu) ↔ పడుకో   | ಮಲಗಲಿಲ್ಲ (Malagalilla / మలగలిల్ల) ↔ పడుకోలేదు         | ಮಲಗುತ್ತಿಲ್ಲ (Malaguttilla / మలగుత్తిల్ల) ↔ పడుకోవడం లేదు         | ಮಲಗಲ್ಲ (Malagalla / మలగల్ల) ↔ పడుకోను         |
+
+_(Note: For the verb "Come", the root "Baa" shifts to its base form "Baru" when adding suffixes)._
