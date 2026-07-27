@@ -136,3 +136,108 @@ Here is how those formulas apply to the 10 most common daily verbs. The pronunci
 | **Sleep** | ಮಲಗು (Malagu) ↔ పడుకో   | ಮಲಗಲಿಲ್ಲ (Malagalilla / మలగలిల్ల) ↔ పడుకోలేదు         | ಮಲಗುತ್ತಿಲ್ಲ (Malaguttilla / మలగుత్తిల్ల) ↔ పడుకోవడం లేదు         | ಮಲಗಲ್ಲ (Malagalla / మలగల్ల) ↔ పడుకోను         |
 
 _(Note: For the verb "Come", the root "Baa" shifts to its base form "Baru" when adding suffixes)._
+
+---
+
+Command structures in Kannada and Telugu are virtually identical. Both languages use the raw root verb for casual commands (to friends or juniors) and simply attach a respect suffix for formal requests (to elders or strangers).
+
+Here is the formula for giving commands, making polite requests, and telling people what _not_ to do.
+
+## The 4 Command Formulas
+
+### 1. Informal Command ("Do this")
+
+Use this with close friends, younger people, or subordinates.
+**The Rule:** Just use the Root Verb!
+**The Telugu Match:** Root Verb.
+
+- **Kannada:** ಮಾಡು (**Maadu** / మాడు)
+- **Telugu:** చేయి (**Cheyi**)
+
+### 2. Formal Command / Polite Request ("Please do this")
+
+Use this for elders, strangers, or professional settings.
+**The Rule:** Change the ending 'u' to **ಇ (i)** or add **ಇರಿ (iri)**.
+**The Telugu Match:** Add **అండి (andi)** to the root.
+
+- **Kannada:** ಮಾಡು (Maadu) ➔ ಮಾಡಿ (**Maadi** / మాడి)
+- **Telugu:** చేయి (Cheyi) ➔ చేయండి (**Cheyandi**)
+
+### 3. Informal Negative ("Don't do this")
+
+**The Rule:** Root + **ಬೇಡ (beda)**
+**The Telugu Match:** Root + **వద్దు (vaddu / oddu)**
+
+- **Kannada:** ಮಾಡು (Maadu) + ಬೇಡ (beda) ➔ ಮಾಡಬೇಡ (**Maadabeda** / మాడబేడ)
+- **Telugu:** చేయి (Cheyi) + వద్దు (oddu) ➔ చేయొద్దు (**Cheyoddu**)
+
+### 4. Formal Negative ("Please don't do this")
+
+**The Rule:** Root + **ಬೇಡಿ (bedi)**
+**The Telugu Match:** Root + **కండి (kandi)**
+
+- **Kannada:** ಮಾಡು (Maadu) + ಬೇಡಿ (bedi) ➔ ಮಾಡಬೇಡಿ (**Maadabedi** / మాడబేడి)
+- **Telugu:** చేయి (Cheyi) + కండి (kandi) ➔ చేయకండి (**Cheyakandi**)
+
+---
+
+## Cheat Sheet: Top Verbs in Command Form
+
+Here are the most common verbs transformed into both Positive and Negative commands.
+
+### Positive Commands (Do / Please Do)
+
+| English  | Kannada (Informal ↔ Formal)              | Pronunciation (Telugu Script) | Telugu (Informal ↔ Formal) |
+| -------- | ---------------------------------------- | ----------------------------- | -------------------------- |
+| **Do**   | ಮಾಡು ↔ ಮಾಡಿ (Maadu ↔ Maadi)              | మాడు ↔ మాడి                   | చేయి ↔ చేయండి              |
+| **Come** | ಬಾ ↔ ಬನ್ನಿ (Baa ↔ Banni)\*               | బా ↔ బన్ని                    | రా ↔ రండి                  |
+| **Go**   | ಹೋಗು ↔ ಹೋಗಿ (Hogu ↔ Hogi)                | హోగు ↔ హోగి                   | వెళ్ళు ↔ వెళ్ళండి          |
+| **Give** | ಕೊಡು ↔ ಕೊಡಿ (Kodu ↔ Kodi)                | కొడు ↔ కొడి                   | ఇవ్వు ↔ ఇవ్వండి            |
+| **Tell** | ಹೇಳು ↔ ಹೇಳಿ (Helu ↔ Heli)                | హేళు ↔ హేళి                   | చెప్పు ↔ చెప్పండి          |
+| **Take** | ತಗೊ ↔ ತಗೊಳ್ಳಿ (Tago ↔ Tagolli)           | తగొ ↔ తగొళ్ళి                 | తీసుకో ↔ తీసుకోండి         |
+| **Sit**  | ಕೂತ್ಕೊ ↔ ಕೂತ್ಕೊಳ್ಳಿ (Kootko ↔ Kootkolli) | కూత్కొ ↔ కూత్కొళ్ళి           | కూర్చో ↔ కూర్చోండి         |
+| **Eat**  | ತಿನ್ನು ↔ ತಿನ್ನಿ (Tinnu ↔ Tinni)          | తిన్ను ↔ తిన్ని               | తిను ↔ తినండి              |
+
+> **Note on "Come":** Just like Telugu has an irregular shift (_Raa_ becomes _Randi_), Kannada also shifts here (_Baa_ becomes _Banni_).
+
+### Negative Commands (Don't / Please Don't)
+
+| English        | Kannada (Informal ↔ Formal)                        | Pronunciation (Telugu Script) | Telugu (Informal ↔ Formal) |
+| -------------- | -------------------------------------------------- | ----------------------------- | -------------------------- |
+| **Don't Do**   | ಮಾಡಬೇಡ ↔ ಮಾಡಬೇಡಿ (Maadabeda ↔ Maadabedi)           | మాడబేడ ↔ మాడబేడి              | చేయొద్దు ↔ చేయకండి         |
+| **Don't Come** | ಬರಬೇಡ ↔ ಬರಬೇಡಿ (Barabeda ↔ Barabedi)               | బరబేడ ↔ బరబేడి                | రావొద్దు ↔ రాకండి          |
+| **Don't Go**   | ಹೋಗಬೇಡ ↔ ಹೋಗಬೇಡಿ (Hogabeda ↔ Hogabedi)             | హోగబేడ ↔ హోగబేడి              | వెళ్ళొద్దు ↔ వెళ్ళకండి     |
+| **Don't Give** | ಕೊಡಬೇಡ ↔ ಕೊಡಬೇಡಿ (Kodabeda ↔ Kodabedi)             | కొడబేడ ↔ కొడబేడి              | ఇవ్వొద్దు ↔ ఇవ్వకండి       |
+| **Don't Tell** | ಹೇಳಬೇಡ ↔ ಹೇಳಬೇಡಿ (Helabeda ↔ Helabedi)             | హేళబేడ ↔ హేళబేడి              | చెప్పొద్దు ↔ చెప్పకండి     |
+| **Don't Take** | ತಗೊಳ್ಳಬೇಡ ↔ ತಗೊಳ್ಳಬೇಡಿ (Tagollabeda ↔ Tagollabedi) | తగొళ్ళబేడ ↔ తగొళ్ళబేడి        | తీసుకోవొద్దు ↔ తీసుకోకండి  |
+
+---
+
+## Real-World Sentence Examples
+
+Because the sentence structure is identical, you can translate word-for-word from Telugu.
+
+**1. "Do this work."**
+
+- **Telugu:** ఈ పని చేయి (Ee pani cheyi)
+- **Kannada:** ಈ ಕೆಲಸ ಮಾಡು (Ee kelasa maadu / ఈ కెలస మాడు)
+
+**2. "Please come here."**
+
+- **Telugu:** ఇక్కడికి రండి (Ikkadiki randi)
+- **Kannada:** ಇಲ್ಲಿಗೆ ಬನ್ನಿ (Illige banni / ఇల్లిగె బన్ని)
+
+**3. "Don't go there."**
+
+- **Telugu:** అక్కడికి వెళ్ళొద్దు (Akkadiki velloddu)
+- **Kannada:** ಅಲ್ಲಿಗೆ ಹೋಗಬೇಡ (Allige hogabeda / అల్లిగె హోగబేడ)
+
+**4. "Please tell the truth."**
+
+- **Telugu:** నిజం చెప్పండి (Nijam cheppandi)
+- **Kannada:** ನಿಜ ಹೇಳಿ (Nija heli / నిజ హేళి)
+
+**5. "Don't eat that."**
+
+- **Telugu:** అది తినకండి (Adi tinakandi) - _Formal_
+- **Kannada:** ಅದು ತಿನ್ನಬೇಡಿ (Adu tinnabedi / అదు తిన్నబేడి) - _Formal_
